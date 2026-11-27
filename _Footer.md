@@ -1,0 +1,1 @@
+[Tortillery+](https://github.com/tecxion/tortillery-plus) · Versión 1.1.5 (beta) · [Incidencias](https://github.com/tecxion/tortillery-plus/issues) · [Discord](https://discord.gg/QAbVYzxPKk) · Licencia GPL-3.0
